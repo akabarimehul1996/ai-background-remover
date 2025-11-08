@@ -1,0 +1,5 @@
+{
+  "name": "AI Background Remover",
+  "description": "An intelligent tool that uses AI to carefully remove the background from any image, preserving fine details and providing a high-quality transparent PNG output.",
+  "requestFramePermissions": []
+}
